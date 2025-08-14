@@ -1,0 +1,39 @@
+.tirle{
+    color: yellow;
+    justify-content: center;
+}
+.container{
+    /* display: flex; */
+    justify-content: center;
+    /* justify-content: space-evenly; */
+    /* flex-wrap: wrap; */
+    
+    
+    
+}
+.containe{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+.hh{
+    justify-content: center;
+    display:flex;
+}
+.o{
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.g{
+    display: flex;
+    gap: 60px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+.d{
+    background-color: lightcoral;
+}
